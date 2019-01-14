@@ -1,5 +1,5 @@
 * ## Overview
-Data cleaning then conduct time series analysis.  <br>
+Data cleaning + conduct time series analysis.  <br>
 
 ***
 
