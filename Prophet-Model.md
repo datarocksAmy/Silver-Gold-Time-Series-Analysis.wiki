@@ -7,8 +7,12 @@ Use open source project provided by Facebook - Prophet to forecast time series p
 * ## Model: [Prophet_Model.py](https://github.com/datarocksAmy/Silver-Gold-Time-Series-Analysis/blob/master/Prophet_Model.py)
 
 ### 1. Data :
-Commodity prices are used as the main predictor with corresponding dates for future prices. Time-series analysis is conducted before building the model. Fore more details, see [Time Series Analysis Wiki]().<br>
+Commodity prices are used as the main predictor with corresponding dates for future prices. Time-series analysis is conducted before building the model. Fore more details, see [Time Series Analysis Wiki](https://github.com/datarocksAmy/Silver-Gold-Time-Series-Analysis/wiki/Time-Series-Analysis).<br>
    * Train/Test Data split : 70/30 
+   * Cross-Validation : <br>
+     * Initial = 730 days
+     * Cut-off period = 180 days
+     * Horizon = 365 days
 
 
 ### 2. Why Prophet Model? : <br>
