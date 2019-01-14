@@ -6,7 +6,8 @@ Use open source project provided by Facebook - Prophet to forecast time series p
 
 * ## Model: [Prophet_Model.py](https://github.com/datarocksAmy/Silver-Gold-Time-Series-Analysis/blob/master/Prophet_Model.py)
 
-### 1. Commodity prices are used as the main predictor with corresponding dates for future prices. Time-series analysis is conducted before building the model. Fore more details, see [Time Series Analysis Wiki]().<br>
+### 1. Data :
+Commodity prices are used as the main predictor with corresponding dates for future prices. Time-series analysis is conducted before building the model. Fore more details, see [Time Series Analysis Wiki]().<br>
    * Train/Test Data split : 70/30 
 
 
@@ -17,7 +18,7 @@ Gold and Silver have a stable price % changes overtime since but volatile on dai
    * Observations in Time Series Analysis : "Human-Scaled Seasonalities", commodity market is volatile, no obvious trend in prices over the 10 years for both commodities 
 
 
-### 3. Where the Model stands out : <br>
+### 3. Where the Model Stands Out : <br>
 Prophet enables us to make straightforward and reasonable forecasts that take into account typical forecasting characteristics : <br>
    * Periodical observations with at least a couple of months of history - weekly, hourly, daily
    * Events happened at irregular intervals and "human-scale" seasonalities
@@ -33,4 +34,4 @@ It works the same as traditional additive models but with the following fine-tun
 
 
 
-> _>>>  See each script for more detailed code documentation._
+> See each script for more detailed code documentation.
