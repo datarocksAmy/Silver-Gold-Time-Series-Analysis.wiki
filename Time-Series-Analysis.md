@@ -10,7 +10,7 @@ Raw data obtain from investing.com is in text format. Volume has a trailing "K" 
 Box plots are also used to observe aggregated data points by month and year for trends and outliers.
 
 ### 2. ObservationsByTimeWindow : <br>
-Price and Volume are further roll-up and re-sampled by week, month to smooth out noise and observe if there's any trends.
+Price and Volume are further rolled-up and re-sampled by week, month to smooth out noise and observe if there's any trends.
 
 
 ### 3. ObservationACF_PACF : <br>
